@@ -65,7 +65,13 @@
 <h3 align="center">💻 Cyber Developer | Programmer</h3>
 
 
+## 🏆 Competitive Programming
 
+<p align="center">
+  <a href="https://codeforces.com/profile/xmenphuchit">
+    <img src="https://img.shields.io/badge/Codeforces-Visit%20My%20Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
+  </a>
+</p>
 
 ## 👨‍💻 About Me
 

@@ -49,16 +49,6 @@
   <img width="70%" src="https://streak-stats.demolab.com?user=tmtm60541-cloud&theme=tokyonight&hide_border=true"/>
 </p>
 
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tmtm60541-cloud/tmtm60541-cloud/output/github-contribution-grid-snake-dark.svg"
-       alt="Contribution Snake"/>
-</p>
-
----
 
 ## 🌐 Connect With Me
 

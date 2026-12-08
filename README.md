@@ -11,7 +11,8 @@
 <h3 align="center">💻 Cyber Developer | Programmer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Programmer+%7C+Developer;Learning+New+Things+Every+Day;Code+%E2%80%A2+Teach+%E2%80%A2+Scale+%E2%80%A2+Repeat"/>
+  <img src="<img width="415" height="739" alt="image" src="https://github.com/user-attachments/assets/2025ec19-0777-437a-a3bf-46fb9bce1b59" />
+
 </p>
 
 ---

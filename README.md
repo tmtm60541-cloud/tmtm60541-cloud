@@ -7,7 +7,9 @@
 </p>
 
 <h1 align="center">Hi, I'm Phuchit 👋</h1>
-
+<p align="center">
+  <b>🚀 Code • Learn • Build • Repeat</b>
+</p>
 
 <h3 align="center">💻 Cyber Developer | Programmer</h3>
 

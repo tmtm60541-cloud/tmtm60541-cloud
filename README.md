@@ -1,4 +1,4 @@
-<img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/d96cdbd2-c042-428f-bc0f-773144c6b038" />
+
 <!-- ANIME CYBERPUNK BANNER -->
 <p align="center">
   <img src="phuchit_anime_github_profile.png2.png"

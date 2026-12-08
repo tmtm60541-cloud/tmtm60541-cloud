@@ -37,7 +37,8 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="<img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/1d79bee0-9e18-4339-bf74-5cdd37b2c956" />
+  <img height="180" src="<<img width="600" height="547" alt="image" src="https://github.com/user-attachments/assets/7dda424f-c814-452c-9442-00eeeb4fb5f0" />
+ />
 "/>
   <img height="180" src="<img width="415" height="739" alt="image" src="https://github.com/user-attachments/assets/2fa0a760-a838-41ff-b59e-f2e2aa16606a" />
 "/>

@@ -1,7 +1,7 @@
 
 <!-- ANIME CYBERPUNK BANNER -->
 <p align="center">
-  <img src="Cyberpunk GitHub Sakura Night (1).png"
+  <img src="Neon Anime GitHub Profile README.png"
        width="100%"
        alt="Phuchit Anime Cyberpunk Banner"/>
 </p>

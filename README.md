@@ -10,12 +10,8 @@
 
 <h3 align="center">💻 Cyber Developer | Programmer</h3>
 
-<p align="center">
-  <img src="<img width="415" height="739" alt="image" src="https://github.com/user-attachments/assets/2025ec19-0777-437a-a3bf-46fb9bce1b59" />
 
-</p>
 
----
 
 ## 👨‍💻 About Me
 

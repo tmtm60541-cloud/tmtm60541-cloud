@@ -73,7 +73,7 @@
   </a>
 </p>
 <p align="center">
-  <a href="https://leetcode.com/">
+  <a href="https://leetcode.com/u/tmtm60541-cloud/">
     <img src="https://img.shields.io/badge/LeetCode-Visit%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
   </a>
 </p>

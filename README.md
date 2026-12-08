@@ -1,4 +1,4 @@
-
+<img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/d96cdbd2-c042-428f-bc0f-773144c6b038" />
 <!-- ANIME CYBERPUNK BANNER -->
 <p align="center">
   <img src="phuchit_anime_github_profile.png2.png"
@@ -37,8 +37,10 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=tmtm60541-cloud&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tmtm60541-cloud&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="180" src="<img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/1d79bee0-9e18-4339-bf74-5cdd37b2c956" />
+"/>
+  <img height="180" src="<img width="415" height="739" alt="image" src="https://github.com/user-attachments/assets/2fa0a760-a838-41ff-b59e-f2e2aa16606a" />
+"/>
 </p>
 
 <p align="center">

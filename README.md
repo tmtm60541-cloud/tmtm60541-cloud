@@ -76,13 +76,6 @@
 - 🎯 My goal is to become a professional developer
 
 ---
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,java,cpp,cs,dart,flutter,mysql,git,github,vscode"/>
-</p>
-
 ## 🌐 Connect With Me
 
 <p align="center">

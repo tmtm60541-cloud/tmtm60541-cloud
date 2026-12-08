@@ -72,7 +72,8 @@
     <img src="https://img.shields.io/badge/Codeforces-Visit%20My%20Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
   </a>
 </p>
-<a href="https://leetcode.com/">
+<p align="center">
+  <a href="https://leetcode.com/">
     <img src="https://img.shields.io/badge/LeetCode-Visit%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
   </a>
 </p>

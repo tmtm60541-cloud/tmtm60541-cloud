@@ -6,9 +6,7 @@
        alt="Phuchit Anime Cyberpunk Banner"/>
 </p>
 
-<h1 align="center">Hi, I'm Phuchit 👋</h1>
-<div align="center">Developer | Student | Tech Explorer</div>
-<p align="center">
+<h1 align="center">Hi, I'm Phuchit 👋</h1><p align="center">
   <b>🚀 Code • Learn • Build • Repeat</b>
 </p>
 <div align="center">

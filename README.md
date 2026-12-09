@@ -79,7 +79,7 @@
 </p>
 <p align="center">
   <a href="https://gitlab.com/xsaxsaxax">
-    <img src="https://img.shields.io/badge/Gitlab-Visit%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
+    <img src="https://img.shields.io/badge/Gitlab-Visit%20My%20Profile-FFA116?style=for-the-badge&logo=gitlab&logoColor=white" />
   </a>
 </p>
 ## 👨‍💻 About Me
